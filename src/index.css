@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111;
+  --font-sans: 'Pretendard', sans-serif;
+}
+
+@layer utilities {
+  .container-padding {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fff;
+  color: var(--color-primary);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+a,
+button,
+[role="button"] {
+  cursor: none;
+}
